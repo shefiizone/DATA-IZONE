@@ -1,0 +1,24 @@
+node_modules/
+build/
+coverage/
+.DS_Store
+*.log
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+!.env.example
+
+# Ignore local database files to prevent overwriting production data
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+database.db
+shop.db
+
+# Ignore built assets and uploads
+public_html/
+!public_html/api/
+uploads/
+
